@@ -1,0 +1,92 @@
+<template>
+  <style>
+    @font-face { font-family: "Montserrat"; font-weight: 500; font-style: normal;
+      src: url("assets/fonts/montserrat-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Montserrat"; font-weight: 700; font-style: normal;
+      src: url("assets/fonts/montserrat-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Montserrat"; font-weight: 800; font-style: normal;
+      src: url("assets/fonts/montserrat-latin-800-normal.woff2") format("woff2"); }
+@font-face { font-family: "Montserrat"; font-weight: 900; font-style: normal;
+      src: url("assets/fonts/montserrat-latin-900-normal.woff2") format("woff2"); }
+    #root {
+      position: absolute;
+      inset: 0;
+      
+  --ink: #ffffff;
+  --accent: #2f6bff;
+  --dark: #0e0f13;
+
+      font-family: "Montserrat", sans-serif;
+      color: var(--ink);
+      background: transparent;
+    }
+    #root .chip {
+      position: absolute;
+      display: inline-block;
+      padding: 11px 20px 10px;
+      background: var(--accent);
+      color: var(--ink);
+      font-weight: 800;
+      font-size: 30px;
+      letter-spacing: 0.12em;
+      border-radius: 9px;
+      white-space: nowrap;
+    }
+    #root .title {
+      position: absolute;
+      font-weight: 900;
+      font-size: 100px;
+      line-height: 1.02;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+    #root .bar {
+      position: absolute;
+      height: 10px;
+      background: var(--accent);
+      border-radius: 5px;
+      transform-origin: 0 50%;
+    }
+    #root .pill {
+      position: absolute;
+      display: inline-block;
+      padding: 15px 28px 14px;
+      background: #ffffff;
+      color: var(--dark);
+      font-weight: 800;
+      font-size: 36px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    
+    #root .hookword { position: absolute; transform-origin: 0 50%; }
+    #root .hookword span { display: inline-block; font-weight: 900; font-size: 112px; letter-spacing: -0.02em;
+      padding: 4px 22px 10px; border-radius: 16px; }
+
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1920" data-height="1080" data-duration="2.85">
+    <div id="hook-chip" class="chip" style="left: 150px; top: 190px;">KOMPETENZVIDEO</div>
+    <div id="hook-w0" class="hookword" style="left: 128px; top: 270px;"><span>Verantwortung</span></div>
+    <div id="hook-w1" class="hookword" style="left: 128px; top: 410px;"><span>Engagement</span></div>
+    <div id="hook-w2" class="hookword" style="left: 128px; top: 550px;"><span>Interesse</span></div>
+    <div id="hook-w3" class="hookword" style="left: 128px; top: 690px;"><span>Kreativität</span></div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.set("#hook-chip", { opacity: 1 }, 0);
+    tl.set("#hook-w0", { opacity: 1 }, 0);
+    tl.fromTo("#hook-w0 span", { backgroundColor: "rgba(47,107,255,0)" }, { backgroundColor: "rgba(47,107,255,1)", duration: 0.12 }, 0.000);
+    tl.fromTo("#hook-w1", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.32, ease: "back.out(1.7)" }, 0.810);
+    tl.to("#hook-w0 span", { backgroundColor: "rgba(47,107,255,0)", duration: 0.12 }, 0.810);
+    tl.fromTo("#hook-w1 span", { backgroundColor: "rgba(47,107,255,0)" }, { backgroundColor: "rgba(47,107,255,1)", duration: 0.12 }, 0.810);
+    tl.fromTo("#hook-w2", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.32, ease: "back.out(1.7)" }, 1.570);
+    tl.to("#hook-w1 span", { backgroundColor: "rgba(47,107,255,0)", duration: 0.12 }, 1.570);
+    tl.fromTo("#hook-w2 span", { backgroundColor: "rgba(47,107,255,0)" }, { backgroundColor: "rgba(47,107,255,1)", duration: 0.12 }, 1.570);
+    tl.fromTo("#hook-w3", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.32, ease: "back.out(1.7)" }, 2.050);
+    tl.to("#hook-w2 span", { backgroundColor: "rgba(47,107,255,0)", duration: 0.12 }, 2.050);
+    tl.fromTo("#hook-w3 span", { backgroundColor: "rgba(47,107,255,0)" }, { backgroundColor: "rgba(47,107,255,1)", duration: 0.12 }, 2.050);
+
+    window.__timelines["hook"] = tl;
+  </script>
+</template>

@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Montserrat"; font-weight: 500; font-style: normal;
+      src: url("assets/fonts/montserrat-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Montserrat"; font-weight: 700; font-style: normal;
+      src: url("assets/fonts/montserrat-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Montserrat"; font-weight: 800; font-style: normal;
+      src: url("assets/fonts/montserrat-latin-800-normal.woff2") format("woff2"); }
+@font-face { font-family: "Montserrat"; font-weight: 900; font-style: normal;
+      src: url("assets/fonts/montserrat-latin-900-normal.woff2") format("woff2"); }
+      :root {
+  --ink: #ffffff;
+  --accent: #2f6bff;
+  --dark: #0e0f13;
+}
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: var(--dark); }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; background: var(--dark); font-family: "Montserrat", sans-serif; }
+      #backplate { position: absolute; left: 1250px; top: 86px; width: 540px; height: 960px; border-radius: 28px; background: var(--accent); z-index: 1; }
+      #window { position: absolute; left: 1224px; top: 60px; width: 540px; height: 960px; border-radius: 28px; overflow: hidden; background: #000; z-index: 2; }
+      .frame { position: absolute; left: 0; top: 0; width: 540px; height: 960px; }
+      .frame video { position: absolute; left: 0; top: 0; width: 540px; height: 960px; object-fit: cover; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="88.63" data-width="1920" data-height="1080">
+      <div id="backplate"></div>
+      <div id="window" data-layout-allow-overflow>
+        <div class="frame" style="transform: scale(1.24); transform-origin: 50% 24%;">
+          <video id="v01" class="clip" src="assets/c5.mp4" data-start="0.0" data-duration="2.85"
+            data-media-start="0.5" data-has-audio="true" data-volume="1" data-fade-in="0.03" data-fade-out="0.04"
+            data-track-index="0" playsinline></video>
+        </div>
+        <div class="frame" style="transform: scale(1.0); transform-origin: 50% 24%;">
+          <video id="v02" class="clip" src="assets/c6.mp4" data-start="2.85" data-duration="6.92"
+            data-media-start="0.32" data-has-audio="true" data-volume="1" data-fade-in="0.03" data-fade-out="0.04"
+            data-track-index="0" playsinline></video>
+        </div>
+        <div class="frame" style="transform: scale(1.16); transform-origin: 50% 24%;">
+          <video id="v03" class="clip" src="assets/c7.mp4" data-start="9.77" data-duration="4.84"
+            data-media-start="0.52" data-has-audio="true" data-volume="1" data-fade-in="0.03" data-fade-out="0.04"
+            data-track-index="0" playsinline></video>
+        </div>
+        <div class="frame" style="transform: scale(1.0); transform-origin: 50% 24%;">
+          <video id="v04" class="clip" src="assets/c7.mp4" data-start="14.61" data-duration="2.57"
+            data-media-start="5.84" data-has-audio="true" data-volume="1" data-fade-in="0.03" data-fade-out="0.04"
+            data-track-index="0" playsinline></video>
+        </div>
+        <div class="frame" style="transform: scale(1.16); transform-origin: 50% 24%;">
+          <video id="v05" class="clip" src="assets/c7.mp4" data-start="17.18" data-duration="2.75"
+            data-media-start="8.79" data-has-audio="true" data-volume="1" data-fade-in="0.03" data-fade-out="0.04"
+            data-track-index="0" playsinline></video>
+        </div>
+        <div class="frame" style="transform: scale(1.0); transform-origin: 50% 24%;">
+          <video id="v06" class="clip" src="assets/c7.mp4" data-start="19.93" data-duration="2.49"
+            data-media-start="11.88" data-has-audio="true" data-volume="1" data-fade-in="0.03" data-fade-out="0.04"
+            data-track-index="0" playsinline></video>
+        </div>
+        <div class="frame" style="transform: scale(1.16); transform-origin: 50% 24%;">
+          <video id="v07" class="clip" src="assets/c2.mp4" data-start="22.42" data-duration="3.78"
+            data-media-start="0.6" data-has-audio="true" data-volume="1" data-fade-in="0.03" data-fade-out="0.04"
+            data-track-index="0" playsinline></video>
+        </div>
+        <div class="frame" style="transform: scale(1.0); transform-origin: 50% 24%;">
+          <video id="v08" class="clip" src="assets/c2.mp4" data-start="26.2" data-duration="3.87"
+            data-media-start="6.66" data-has-audio="true" data-volume="1" data-fade-in="0.03" data-fade-out="0.04"
+            data-track-index="0" playsinline></video>
+        </div>
+        <div class="frame" style="transform: scale(1.16); transform-origin: 50% 24%;">
+          <video id="v09" class="clip" src="assets/c2.mp4" data-start="30.07" data-duration="5.24"
+            data-media-start="10.88" data-has-audio="true" data-volume="1" data-fade-in="0.03" data-fade-out="0.04"
+            data-track-index="0" playsinline></video>
+        </div>
+        <div class="frame" style="transform: scale(1.0); transform-origin: 50% 24%;">
+          <video id="v10" class="clip" src="assets/c2.mp4" data-start="35.31" data-duration="1.65"
+            data-media-start="16.51" data-has-audio="true" data-volume="1" data-fade-in="0.03" data-fade-out="0.04"
+            data-track-index="0" playsinline></video>
+        </div>
+        <div class="frame" style="transform: scale(1.16); transform-origin: 50% 24%;">
+          <video id="v11" class="clip" src="assets/c2.mp4" data-start="36.96" data-duration="1.27"
+            data-media-start="18.84" data-has-audio="true" data-volume="1" data-fade-in="0.03" data-fade-out="0.04"
+            data-track-index="0" playsinline></video>
+        </div>
+        <div class="frame" style="transform: scale(1.0); transform-origin: 50% 24%;">
+          <video id="v12" class="clip" src="assets/c2.mp4" data-start="38.23" data-duration="8.11"
+            data-media-start="20.47" data-has-audio="true" data-volume="1" data-fade-in="0.03" data-fade-out="0.04"
+            data-track-index="0" playsinline></video>
+        </div>
+        <div class="frame" style="transform: scale(1.16); transform-origin: 50% 24%;">
+          <video id="v13" class="clip" src="assets/c3.mp4" data-start="46.34" data-duration="5.75"
+            data-media-start="0.56" data-has-audio="true" data-volume="1" data-fade-in="0.03" data-fade-out="0.04"
+            data-track-index="0" playsinline></video>
+        </div>
+        <div class="frame" style="transform: scale(1.0); transform-origin: 50% 24%;">
+          <video id="v14" class="clip" src="assets/c3.mp4" data-start="52.09" data-duration="2.84"
+            data-media-start="7.21" data-has-audio="true" data-volume="1" data-fade-in="0.03" data-fade-out="0.04"
+            data-track-index="0" playsinline></video>
+        </div>
+        <div class="frame" style="transform: scale(1.16); transform-origin: 50% 24%;">
+          <video id="v15" class="clip" src="assets/c3.mp4" data-start="54.93" data-duration="0.49"
+            data-media-start="10.48" data-has-audio="true" data-volume="1" data-fade-in="0.03" data-fade-out="0.04"
+            data-track-index="0" playsinline></video>
+        </div>
+        <div class="frame" style="transform: scale(1.0); transform-origin: 50% 24%;">
+          <video id="v16" class="clip" src="assets/c3.mp4" data-start="55.42" data-duration="5.96"
+            data-media-start="11.29" data-has-audio="true" data-volume="1" data-fade-in="0.03" data-fade-out="0.04"
+            data-track-index="0" playsinline></video>
+        </div>
+        <div class="frame" style="transform: scale(1.16); transform-origin: 50% 24%;">
+          <video id="v17" class="clip" src="assets/c1.mp4" data-start="61.38" data-duration="2.6"
+            data-media-start="0.65" data-has-audio="true" data-volume="1" data-fade-in="0.03" data-fade-out="0.04"
+            data-track-index="0" playsinline></video>
+        </div>
+        <div class="frame" style="transform: scale(1.0); transform-origin: 50% 24%;">
+          <video id="v18" class="clip" src="assets/c1.mp4" data-start="63.98" data-duration="2.42"
+            data-media-start="3.61" data-has-audio="true" data-volume="1" data-fade-in="0.03" data-fade-out="0.04"
+            data-track-index="0" playsinline></video>
+        </div>
+        <div class="frame" style="transform: scale(1.16); transform-origin: 50% 24%;">
+          <video id="v19" class="clip" src="assets/c1.mp4" data-start="66.4" data-duration="3.47"
+            data-media-start="6.35" data-has-audio="true" data-volume="1" data-fade-in="0.03" data-fade-out="0.04"
+            data-track-index="0" playsinline></video>
+        </div>
+        <div class="frame" style="transform: scale(1.0); transform-origin: 50% 24%;">
+          <video id="v20" class="clip" src="assets/c1.mp4" data-start="69.87" data-duration="1.93"
+            data-media-start="10.32" data-has-audio="true" data-volume="1" data-fade-in="0.03" data-fade-out="0.04"
+            data-track-index="0" playsinline></video>
+        </div>
+        <div class="frame" style="transform: scale(1.16); transform-origin: 50% 24%;">
+          <video id="v21" class="clip" src="assets/c4.mp4" data-start="71.8" data-duration="9.24"
+            data-media-start="0.44" data-has-audio="true" data-volume="1" data-fade-in="0.03" data-fade-out="0.04"
+            data-track-index="0" playsinline></video>
+        </div>
+        <div class="frame" style="transform: scale(1.0); transform-origin: 50% 24%;">
+          <video id="v22" class="clip" src="assets/c5.mp4" data-start="81.04" data-duration="4.59"
+            data-media-start="3.62" data-has-audio="true" data-volume="1" data-fade-in="0.03" data-fade-out="0.04"
+            data-track-index="0" playsinline></video>
+        </div>
+      </div>
+      <div id="hook" data-composition-id="hook" data-composition-src="compositions/hook.html" data-start="0.0" data-duration="2.85" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 5;"></div>
+      <div id="intro" data-composition-id="intro" data-composition-src="compositions/intro.html" data-start="2.85" data-duration="6.92" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 5;"></div>
+      <div id="checku" data-composition-id="checku" data-composition-src="compositions/checku.html" data-start="9.77" data-duration="12.65" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 5;"></div>
+      <div id="s1" data-composition-id="s1" data-composition-src="compositions/s1.html" data-start="22.42" data-duration="23.92" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 5;"></div>
+      <div id="s2" data-composition-id="s2" data-composition-src="compositions/s2.html" data-start="46.34" data-duration="15.04" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 5;"></div>
+      <div id="s3" data-composition-id="s3" data-composition-src="compositions/s3.html" data-start="61.38" data-duration="19.66" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 5;"></div>
+      <div id="outro" data-composition-id="outro" data-composition-src="compositions/outro.html" data-start="81.04" data-duration="4.59" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 5;"></div>
+      <div id="endcard" data-composition-id="endcard" data-composition-src="compositions/endcard.html" data-start="85.63" data-duration="3.0" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 9;"></div>
+      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="85.63" data-track-index="2" data-track-kind="captions" data-width="1920" data-height="1080" style="z-index: 6;"></div>
+      <div id="wipes" data-composition-id="wipes" data-composition-src="compositions/wipes.html" data-start="0" data-duration="85.63" data-track-index="3" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 8;"></div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

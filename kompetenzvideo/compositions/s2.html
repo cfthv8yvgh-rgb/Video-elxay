@@ -1,0 +1,86 @@
+<template>
+  <style>
+    @font-face { font-family: "Montserrat"; font-weight: 500; font-style: normal;
+      src: url("assets/fonts/montserrat-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Montserrat"; font-weight: 700; font-style: normal;
+      src: url("assets/fonts/montserrat-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Montserrat"; font-weight: 800; font-style: normal;
+      src: url("assets/fonts/montserrat-latin-800-normal.woff2") format("woff2"); }
+@font-face { font-family: "Montserrat"; font-weight: 900; font-style: normal;
+      src: url("assets/fonts/montserrat-latin-900-normal.woff2") format("woff2"); }
+    #root {
+      position: absolute;
+      inset: 0;
+      
+  --ink: #ffffff;
+  --accent: #2f6bff;
+  --dark: #0e0f13;
+
+      font-family: "Montserrat", sans-serif;
+      color: var(--ink);
+      background: transparent;
+    }
+    #root .chip {
+      position: absolute;
+      display: inline-block;
+      padding: 11px 20px 10px;
+      background: var(--accent);
+      color: var(--ink);
+      font-weight: 800;
+      font-size: 30px;
+      letter-spacing: 0.12em;
+      border-radius: 9px;
+      white-space: nowrap;
+    }
+    #root .title {
+      position: absolute;
+      font-weight: 900;
+      font-size: 100px;
+      line-height: 1.02;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+    #root .bar {
+      position: absolute;
+      height: 10px;
+      background: var(--accent);
+      border-radius: 5px;
+      transform-origin: 0 50%;
+    }
+    #root .pill {
+      position: absolute;
+      display: inline-block;
+      padding: 15px 28px 14px;
+      background: #ffffff;
+      color: var(--dark);
+      font-weight: 800;
+      font-size: 36px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    
+  </style>
+  <div id="root" data-composition-id="s2" data-width="1920" data-height="1080" data-duration="15.04">
+    <div id="s2-chip" class="chip" style="left: 150px; top: 150px;">STÄRKE 02</div>
+    <div id="s2-title" class="title" style="left: 146px; top: 210px; font-size: 100px;">Interesse &amp;<br>Engagement</div>
+    <div id="s2-bar" class="bar" style="left: 150px; top: 432px; width: 180px;"></div>
+    <div id="s2-p0" class="pill" style="left: 150px; top: 476px;">Außerschulische Kurse</div>
+    <div id="s2-p1" class="pill" style="left: 150px; top: 568px;">Chemie</div>
+    <div id="s2-p2" class="pill" style="left: 360px; top: 568px;">Biologie</div>
+    <div id="s2-p3" class="pill" style="left: 592px; top: 568px;">Technik</div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s2-chip", { opacity: 0, scale: 0.82 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(1.7)" }, 0.320);
+    tl.fromTo("#s2-title", { opacity: 0, y: 36, filter: "blur(6px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out" }, 0.420);
+    tl.fromTo("#s2-bar", { scaleX: 0 }, { scaleX: 1, duration: 0.4, ease: "power4.out" }, 0.600);
+    tl.fromTo("#s2-p0", { opacity: 0, scale: 0.82 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(1.7)" }, 6.040);
+    tl.fromTo("#s2-p1", { opacity: 0, scale: 0.82 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(1.7)" }, 9.210);
+    tl.fromTo("#s2-p2", { opacity: 0, scale: 0.82 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(1.7)" }, 10.810);
+    tl.fromTo("#s2-p3", { opacity: 0, scale: 0.82 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(1.7)" }, 11.430);
+    tl.fromTo("#s2-chip, #s2-title, #s2-bar, #s2 .pill", { opacity: 1 }, { opacity: 0, duration: 0.22, ease: "power2.in", immediateRender: false }, 14.740);
+
+    window.__timelines["s2"] = tl;
+  </script>
+</template>

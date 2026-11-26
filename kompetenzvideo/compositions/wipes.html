@@ -1,0 +1,81 @@
+<template>
+  <style>
+    @font-face { font-family: "Montserrat"; font-weight: 500; font-style: normal;
+      src: url("assets/fonts/montserrat-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Montserrat"; font-weight: 700; font-style: normal;
+      src: url("assets/fonts/montserrat-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Montserrat"; font-weight: 800; font-style: normal;
+      src: url("assets/fonts/montserrat-latin-800-normal.woff2") format("woff2"); }
+@font-face { font-family: "Montserrat"; font-weight: 900; font-style: normal;
+      src: url("assets/fonts/montserrat-latin-900-normal.woff2") format("woff2"); }
+    #root {
+      position: absolute;
+      inset: 0;
+      
+  --ink: #ffffff;
+  --accent: #2f6bff;
+  --dark: #0e0f13;
+
+      font-family: "Montserrat", sans-serif;
+      color: var(--ink);
+      background: transparent;
+    }
+    #root .chip {
+      position: absolute;
+      display: inline-block;
+      padding: 11px 20px 10px;
+      background: var(--accent);
+      color: var(--ink);
+      font-weight: 800;
+      font-size: 30px;
+      letter-spacing: 0.12em;
+      border-radius: 9px;
+      white-space: nowrap;
+    }
+    #root .title {
+      position: absolute;
+      font-weight: 900;
+      font-size: 100px;
+      line-height: 1.02;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+    #root .bar {
+      position: absolute;
+      height: 10px;
+      background: var(--accent);
+      border-radius: 5px;
+      transform-origin: 0 50%;
+    }
+    #root .pill {
+      position: absolute;
+      display: inline-block;
+      padding: 15px 28px 14px;
+      background: #ffffff;
+      color: var(--dark);
+      font-weight: 800;
+      font-size: 36px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+        #root .wipe { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; background: var(--accent); }
+
+  </style>
+  <div id="root" data-composition-id="wipes" data-width="1920" data-height="1080" data-duration="85.63">
+    <div id="wipe0" class="wipe"></div>
+    <div id="wipe1" class="wipe"></div>
+    <div id="wipe2" class="wipe"></div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#wipe0", { x: 1960 }, { x: 0, duration: 0.22, ease: "power3.in" }, 22.200);
+    tl.to("#wipe0", { x: -1960, duration: 0.28, ease: "power3.out" }, 22.420);
+    tl.fromTo("#wipe1", { x: 1960 }, { x: 0, duration: 0.22, ease: "power3.in" }, 46.120);
+    tl.to("#wipe1", { x: -1960, duration: 0.28, ease: "power3.out" }, 46.340);
+    tl.fromTo("#wipe2", { x: 1960 }, { x: 0, duration: 0.22, ease: "power3.in" }, 61.160);
+    tl.to("#wipe2", { x: -1960, duration: 0.28, ease: "power3.out" }, 61.380);
+
+    window.__timelines["wipes"] = tl;
+  </script>
+</template>

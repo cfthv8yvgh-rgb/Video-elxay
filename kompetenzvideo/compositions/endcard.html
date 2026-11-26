@@ -1,0 +1,87 @@
+<template>
+  <style>
+    @font-face { font-family: "Montserrat"; font-weight: 500; font-style: normal;
+      src: url("assets/fonts/montserrat-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Montserrat"; font-weight: 700; font-style: normal;
+      src: url("assets/fonts/montserrat-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Montserrat"; font-weight: 800; font-style: normal;
+      src: url("assets/fonts/montserrat-latin-800-normal.woff2") format("woff2"); }
+@font-face { font-family: "Montserrat"; font-weight: 900; font-style: normal;
+      src: url("assets/fonts/montserrat-latin-900-normal.woff2") format("woff2"); }
+    #root {
+      position: absolute;
+      inset: 0;
+      
+  --ink: #ffffff;
+  --accent: #2f6bff;
+  --dark: #0e0f13;
+
+      font-family: "Montserrat", sans-serif;
+      color: var(--ink);
+      background: transparent;
+    }
+    #root .chip {
+      position: absolute;
+      display: inline-block;
+      padding: 11px 20px 10px;
+      background: var(--accent);
+      color: var(--ink);
+      font-weight: 800;
+      font-size: 30px;
+      letter-spacing: 0.12em;
+      border-radius: 9px;
+      white-space: nowrap;
+    }
+    #root .title {
+      position: absolute;
+      font-weight: 900;
+      font-size: 100px;
+      line-height: 1.02;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+    #root .bar {
+      position: absolute;
+      height: 10px;
+      background: var(--accent);
+      border-radius: 5px;
+      transform-origin: 0 50%;
+    }
+    #root .pill {
+      position: absolute;
+      display: inline-block;
+      padding: 15px 28px 14px;
+      background: #ffffff;
+      color: var(--dark);
+      font-weight: 800;
+      font-size: 36px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    
+    #root .endbg { position: absolute; inset: 0; background: var(--dark); }
+    #root .endline { position: absolute; font-weight: 700; font-size: 46px; color: rgba(255,255,255,0.88); white-space: nowrap; }
+    #root .endthx { position: absolute; font-weight: 500; font-size: 38px; color: rgba(255,255,255,0.6); white-space: nowrap; }
+
+  </style>
+  <div id="root" data-composition-id="endcard" data-width="1920" data-height="1080" data-duration="3.0">
+    <div id="end-bg" class="endbg"></div>
+    <div id="end-chip" class="chip" style="left: 150px; top: 330px;">KOMPETENZVIDEO</div>
+    <div id="end-name" class="title" style="left: 144px; top: 390px; font-size: 170px;">Elyas</div>
+    <div id="end-bar" class="bar" style="left: 150px; top: 580px; width: 200px;"></div>
+    <div id="end-line" class="endline" style="left: 150px; top: 630px;">Verantwortung · Engagement · Interesse · Kreativität</div>
+    <div id="end-thx" class="endthx" style="left: 150px; top: 710px;">Danke fürs Zuschauen!</div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#end-bg", { opacity: 0 }, { opacity: 1, duration: 0.35, ease: "power2.inOut" }, 0);
+    tl.fromTo("#end-chip", { opacity: 0, scale: 0.82 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(1.7)" }, 0.250);
+    tl.fromTo("#end-name", { opacity: 0, y: 36, filter: "blur(6px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out" }, 0.320);
+    tl.fromTo("#end-bar", { scaleX: 0 }, { scaleX: 1, duration: 0.4, ease: "power4.out" }, 0.500);
+    tl.fromTo("#end-line", { opacity: 0, y: 24, filter: "blur(6px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out" }, 0.620);
+    tl.fromTo("#end-thx", { opacity: 0, y: 24, filter: "blur(6px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out" }, 0.900);
+
+    window.__timelines["endcard"] = tl;
+  </script>
+</template>
